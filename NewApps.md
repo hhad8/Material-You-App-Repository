@@ -176,6 +176,7 @@
 	- **指南针**
 	- **账号二步验证**
 	     - [Aegis](https://github.com/beemdevelopment/Aegis) **`Full` `FOSS`**
+	     - [Stratum](https://github.com/stratumauth/app) **`Full` `FOSS`**
 	- **密码管理**
 	- **文件互传**
 	- **设备互联**
